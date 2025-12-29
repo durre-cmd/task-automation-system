@@ -1,0 +1,57 @@
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.task-form {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.task-form input,
+.task-form button {
+  padding: 10px;
+  font-size: 16px;
+}
+
+.task-form button {
+  background: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.task-list {
+  display: grid;
+  gap: 15px;
+}
+
+.task-card {
+  background: white;
+  padding: 15px;
+  border-radius: 6px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.task-card.completed {
+  border-left: 5px solid green;
+}
+
+.task-card.pending {
+  border-left: 5px solid orange;
+}
+
+.task-card button {
+  margin-top: 10px;
+  padding: 8px;
+  background: green;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
